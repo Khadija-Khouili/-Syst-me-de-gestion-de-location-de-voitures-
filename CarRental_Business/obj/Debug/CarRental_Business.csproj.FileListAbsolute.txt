@@ -1,0 +1,9 @@
+C:\xampp\car-rental-management-system-master\CarRental_Business\bin\Debug\CarRental_Business.dll
+C:\xampp\car-rental-management-system-master\CarRental_Business\bin\Debug\CarRental_Business.pdb
+C:\xampp\car-rental-management-system-master\CarRental_Business\bin\Debug\CarRental_DataAccess.dll
+C:\xampp\car-rental-management-system-master\CarRental_Business\bin\Debug\CarRental_DataAccess.pdb
+C:\xampp\car-rental-management-system-master\CarRental_Business\obj\Debug\CarRental_Business.csproj.AssemblyReference.cache
+C:\xampp\car-rental-management-system-master\CarRental_Business\obj\Debug\CarRental_Business.csproj.CoreCompileInputs.cache
+C:\xampp\car-rental-management-system-master\CarRental_Business\obj\Debug\CarRenta.0AF673AE.Up2Date
+C:\xampp\car-rental-management-system-master\CarRental_Business\obj\Debug\CarRental_Business.dll
+C:\xampp\car-rental-management-system-master\CarRental_Business\obj\Debug\CarRental_Business.pdb

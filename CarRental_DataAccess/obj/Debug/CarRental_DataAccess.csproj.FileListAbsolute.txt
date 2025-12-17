@@ -1,0 +1,6 @@
+C:\xampp\car-rental-management-system-master\CarRental_DataAccess\bin\Debug\CarRental_DataAccess.dll
+C:\xampp\car-rental-management-system-master\CarRental_DataAccess\bin\Debug\CarRental_DataAccess.pdb
+C:\xampp\car-rental-management-system-master\CarRental_DataAccess\obj\Debug\CarRental_DataAccess.csproj.AssemblyReference.cache
+C:\xampp\car-rental-management-system-master\CarRental_DataAccess\obj\Debug\CarRental_DataAccess.csproj.CoreCompileInputs.cache
+C:\xampp\car-rental-management-system-master\CarRental_DataAccess\obj\Debug\CarRental_DataAccess.dll
+C:\xampp\car-rental-management-system-master\CarRental_DataAccess\obj\Debug\CarRental_DataAccess.pdb
